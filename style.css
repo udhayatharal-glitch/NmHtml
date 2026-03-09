@@ -1,0 +1,147 @@
+body{
+
+font-family: Arial;
+
+padding:20px;
+
+/* Colorful gradient + background image */
+
+background: linear-gradient(
+
+rgba(255,0,0,0.4),
+
+rgba(255,165,0,0.4),
+
+rgba(255,255,0,0.4),
+
+rgba(0,128,0,0.4),
+
+rgba(0,0,255,0.4)
+
+),
+
+url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+
+background-size: cover;
+
+background-position: center;
+
+background-repeat: no-repeat;
+
+background-attachment: fixed;
+
+}
+
+/* Title style */
+
+h2{
+
+text-align:center;
+
+color:white;
+
+text-shadow:2px 2px 5px black;
+
+}
+
+/* Form card */
+
+form{
+
+width:60%;
+
+margin:auto;
+
+background:rgba(255,255,255,0.9);
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 0 15px black;
+
+}
+
+fieldset{
+
+margin-bottom:20px;
+
+padding:15px;
+
+border:2px solid purple;
+
+}
+
+legend{
+
+font-weight:bold;
+
+color:purple;
+
+}
+
+label{
+
+display:block;
+
+margin-top:10px;
+
+}
+
+input,select,textarea{
+
+width:100%;
+
+padding:8px;
+
+margin-top:5px;
+
+border-radius:5px;
+
+border:1px solid #ccc;
+
+}
+
+textarea{
+
+height:80px;
+
+}
+
+button{
+
+padding:10px 20px;
+
+margin-top:10px;
+
+margin-right:10px;
+
+border:none;
+
+border-radius:5px;
+
+background:linear-gradient(to right,red,orange,yellow,green,blue);
+
+color:white;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+opacity:0.8;
+
+}
+
+#message{
+
+text-align:center;
+
+font-weight:bold;
+
+color:white;
+
+margin-top:20px;
+
+}
